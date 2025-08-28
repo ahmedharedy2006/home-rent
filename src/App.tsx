@@ -17,6 +17,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./assets/site.css";
 import UserProfileDropdown from './user';
 import sidebarBg from "./assets/side-bg.png";
+import FreeLocationMap from './map';
 
 
 // Simple CSS-based collapse solution
@@ -186,6 +187,7 @@ const App: React.FC = () => {
             <Route path="/house/add" element={<AddHouse />} />
             <Route path="/house/edit/:id" element={<EditHouse />} />
             <Route path="/report" element={<EmployeeReport />} />
+            <Route path="/map" element={<FreeLocationMap />} />
           </Routes>
         </div>
       </div>
